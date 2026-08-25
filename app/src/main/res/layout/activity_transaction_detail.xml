@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transaction Details"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Basic Info -->
+        <TextView
+            android:id="@+id/detailUser"
+            style="@style/detailStyle"/>
+
+        <TextView
+            android:id="@+id/detailAmount"
+            style="@style/detailStyle"/>
+
+        <TextView
+            android:id="@+id/detailLocation"
+            style="@style/detailStyle"/>
+
+        <TextView
+            android:id="@+id/detailDevice"
+            style="@style/detailStyle"/>
+
+        <TextView
+            android:id="@+id/detailTime"
+            style="@style/detailStyle"/>
+
+        <!-- Risk Info -->
+        <TextView
+            android:id="@+id/detailRiskScore"
+            style="@style/detailStyle"/>
+
+        <TextView
+            android:id="@+id/detailStatus"
+            style="@style/detailStyle"/>
+
+        <!-- 🔥 Processing Time -->
+        <TextView
+            android:id="@+id/detailProcessingTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Processing Time:"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Fraud Reason Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fraud Reason"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="24dp"/>
+
+        <!-- Fraud Reason Content -->
+        <TextView
+            android:id="@+id/detailReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFCDD2"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#1E1E1E"
+            android:layout_marginTop="8dp"/>
+
+        <!-- 🔥 View Profile Button -->
+        <Button
+            android:id="@+id/btnViewProfile"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="View User Risk Profile"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#6200EE"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+
+</ScrollView>
